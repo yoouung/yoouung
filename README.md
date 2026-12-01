@@ -1,8 +1,11 @@
 <div align="center">
 
-  ![transparent](https://capsule-render.vercel.app/api?type=transparent&fontColor=11111&text=Park%20Jae%20Young%20&desc=Jamie&height=150&fontSize=25&fontAlignY=30&descSize=20)
+  ![transparent](https://capsule-render.vercel.app/api?type=transparent&fontColor=11111&text=Park%20Jae%20Young%20&desc=Software&nbsp;Developer&height=150&fontSize=25&fontAlignY=30&descSize=20)
 
-  화면 구현을 너머 사용성을 고민하는 <br/>프론트엔드 개발자 <strong>박재영</strong>입니다.
+
+사용자의 문제를 이해하고, 서비스가 안정적으로 동작하는 구조까지 고민하는 개발자입니다.<br/>
+웹 개발을 기반으로 API, 데이터 처리, 서비스 성능과 안정성까지 개발 경험을 넓혀가고 있습니다.
+
 
 
 </div>
@@ -11,34 +14,22 @@
 <br/>
 <br/>
 
-### 🚀 Skills & Tech Stack
+### Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/React-61dbfb?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JavaScript-f0db4f?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"/>
-  
-</p>
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript |
+| Web | React, Next.js, TanStack Query, Zustand, Tailwind CSS |
+| Server & Data | Node.js, Firebase, Supabase, PostgreSQL |
+| Deployment | Vercel, Netlify |
+| Also worked with | Java, Python |
 
 <br/>
 
-### 💼 Projects
+### Selected Projects
 
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| [🔗 Wooco](https://github.com/yoouung/wooco-fe) | 지역 기반 놀거리 아카이빙 서비스 | Next.js, TypeScript, Tailwind CSS, Zustand, TanStack Query, Kakao Map API |
-| [🔗 DAO](https://github.com/yoouung/dao-fe) | 3D 모델 기반 추억 공유 SNS | Next.js, TypeScript, Three.js, Zustand, STOMP, TanStack Query, React |
-| [🔗 P-Helper](https://github.com/yoouung/CapstoneProject-Afterwards) | 웹 기반 비정형 데이터 정제 도구 | React, JavaScript, Styled Components, IndexedDB |
-
-
-<br/>
-
-### 📊 Stats
-
-[![yoouung](http://mazassumnida.wtf/api/v2/generate_badge?boj=yoouung)](https://solved.ac/yoouung)
+| Project | Description | Highlights |
+| :--- | :--- | :--- |
+| [WOOCO](https://github.com/yoouung/wooco-fe) | 지역 기반 장소·코스 아카이빙 플랫폼 | 모바일 호환성 개선 · 실시간 소통 기능 개발 |
+| [DAO](https://github.com/yoouung/DAO-fe) | 3D 공간에서 추억을 기록하고 소통하는 커뮤니티 | Next.js 기반 서비스 고도화 · 디스콰이엇 트렌딩 프로덕트 선정 |
+| [P-Helper](https://github.com/yoouung/CapstoneProject-Afterwards) | 웹 기반 비정형 텍스트 데이터 정제 도구 | 2023 캡스톤디자인 대상 수상 · 기업 기술이전 |
